@@ -1,0 +1,6 @@
+{
+  "name": "infinity-homestay-website",
+  "private": true,
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "typescript": "^5.8.3" }
+}

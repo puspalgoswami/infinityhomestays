@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rooms & Rates — Infinity Homestay</title>
+    <meta name="description"
+        content="Explore all seven rooms at Infinity Homestay in Darjeeling and enquire about nightly rates.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="rooms-page">
+    <header class="header scrolled" id="header"><a class="brand" href="index.html" aria-label="Infinity Homestay home"><img class="brand-light" src="assets/images/logo-white.png" alt="Infinity Homestay logo"><img class="brand-dark" src="assets/images/logo-green.png" alt="Infinity Homestay logo"></a><button class="menu-toggle" id="menuToggle" aria-controls="nav"
+            aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+        <nav id="nav" class="nav"><div class="nav-tabs" role="group" aria-label="Main pages"><span class="nav-glider" aria-hidden="true"></span><a class="nav-tab" href="index.html">Home</a><a class="nav-tab" href="room.html">Rooms</a></div><a class="nav-cta"
+                href="contact.html">Contact ↗</a></nav>
+    </header>
+    <main class="room-page-main wrap">
+        <section class="room-page-hero-selection">
+            <div class="room-page-hero-copy">
+                <p class="eyebrow">ROOMS & RATES</p>
+                <h1>Find your room<br><em>in the hills.</em></h1>
+                <p class="room-page-intro">Seven rooms are listed below. Five are open for enquiries and two are marked unavailable. Confirm rates, occupancy and facilities with the host.</p>
+            </div>
+            <aside class="room-cart-panel room-selection-summary" id="roomCart" aria-live="polite">
+                <p class="eyebrow">YOUR ROOM SELECTION</p>
+                <h3><span id="selectedRoomCount">0</span> rooms selected</h3>
+                <p id="selectedRoomList">Choose rooms below to build your enquiry.</p>
+                <div class="room-selection-summary-actions">
+                    <button id="clearRoomSelection" class="room-clear-btn" type="button" disabled>Clear selection</button>
+                    <button id="roomEnquiryBtn" class="btn btn-green" type="button" disabled>Enquire about selected rooms ↗</button>
+                </div>
+            </aside>
+        </section>
+        <section class="room-tools" aria-label="Find a room">
+            <div class="room-tools-top"><div><p class="eyebrow">FIND YOUR STAY</p><h2>Choose a room.</h2></div>
+            <label class="room-search" for="roomSearch"><span aria-hidden="true">⌕</span><input id="roomSearch" type="search" placeholder="Search rooms" autocomplete="off"><kbd>/</kbd></label></div>
+            <div class="room-filter-pills" role="group" aria-label="Filter rooms">
+                <button class="room-filter active" type="button" data-room-filter="all" aria-pressed="true">All rooms <span>7</span></button>
+                <button class="room-filter" type="button" data-room-filter="available" aria-pressed="false">Available to enquire <span>5</span></button>
+                <button class="room-filter" type="button" data-room-filter="unavailable" aria-pressed="false">Unavailable <span>2</span></button></div>
+            <p class="room-results" id="roomResults" aria-live="polite">Showing all 7 rooms</p>
+        </section>
+        <div class="room-grid room-grid-seven room-page-catalog">
+            <article class="room-card room-detail-card" data-room-status="available">
+                <div class="room-image room-photo room-image-a image-skeleton"><img src="assets/images/actual-property/room 1/WhatsApp Image 2026-11-28 at 09.45.03.jpeg" alt="Room 01 at Infinity Homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 01</span><span
+                        class="room-status available">Available to enquire</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 01</p>
+                    <h3>Room 01</h3>
+                    <p>Comfortable accommodation with a quiet mountain atmosphere.</p>
+                    <div class="room-detail-meta"><span>Occupancy: confirm with host</span><span>Rate / night: on
+                            request</span></div>
+                    <div class="room-feature-list"><span>Enquire for room features</span></div>
+                    <div class="room-bottom"><strong class="price price-request">Rate on request</strong><button
+                            class="room-select-btn" type="button" data-room-select="Room 01" aria-pressed="false">＋ Add
+                            to selection</button></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card" data-room-status="available">
+                <div class="room-image room-photo room-image-b image-skeleton"><img src="assets/images/actual-property/room 2/WhatsApp Image 2026-11-28 at 09.45.07.jpeg" alt="Room 02 at Infinity Homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 02</span><span
+                        class="room-status available">Available to enquire</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 02</p>
+                    <h3>Room 02</h3>
+                    <p>A cosy option for guests looking for a restful stay in the hills.</p>
+                    <div class="room-detail-meta"><span>Occupancy: confirm with host</span><span>Rate / night: on
+                            request</span></div>
+                    <div class="room-feature-list"><span>Enquire for room features</span></div>
+                    <div class="room-bottom"><strong class="price price-request">Rate on request</strong><button
+                            class="room-select-btn" type="button" data-room-select="Room 02" aria-pressed="false">＋ Add
+                            to selection</button></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card" data-room-status="available">
+                <div class="room-image room-photo room-image-c image-skeleton"><img src="assets/images/actual-property/room 3/WhatsApp Image 2026-11-28 at 09.45.08.jpeg" alt="Room 03 at Infinity Homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 03</span><span
+                        class="room-status available">Available to enquire</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 03</p>
+                    <h3>Room 03</h3>
+                    <p>A simple mountain base for exploring Darjeeling and nearby attractions.</p>
+                    <div class="room-detail-meta"><span>Occupancy: confirm with host</span><span>Rate / night: on
+                            request</span></div>
+                    <div class="room-feature-list"><span>Enquire for room features</span></div>
+                    <div class="room-bottom"><strong class="price price-request">Rate on request</strong><button
+                            class="room-select-btn" type="button" data-room-select="Room 03" aria-pressed="false">＋ Add
+                            to selection</button></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card" data-room-status="available">
+                <div class="room-image room-photo room-image-a image-skeleton"><img src="assets/images/actual-property/room 1/WhatsApp Image 2026-11-28 at 09.45.04.jpeg" alt="Room interior representing the homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 04</span><span
+                        class="room-status available">Available to enquire</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 04</p>
+                    <h3>Room 04</h3>
+                    <p>Relax and unwind after a day discovering the mountain surroundings.</p>
+                    <div class="room-detail-meta"><span>Occupancy: confirm with host</span><span>Rate / night: on
+                            request</span></div>
+                    <div class="room-feature-list"><span>Enquire for room features</span></div>
+                    <div class="room-bottom"><strong class="price price-request">Rate on request</strong><button
+                            class="room-select-btn" type="button" data-room-select="Room 04" aria-pressed="false">＋ Add
+                            to selection</button></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card" data-room-status="available">
+                <div class="room-image room-photo room-image-b image-skeleton"><img src="assets/images/actual-property/room 2/WhatsApp Image 2026-11-28 at 09.45.07 (1).jpeg" alt="Room interior representing the homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 05</span><span
+                        class="room-status available">Available to enquire</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 05</p>
+                    <h3>Room 05</h3>
+                    <p>Warm, welcoming accommodation for your Darjeeling getaway.</p>
+                    <div class="room-detail-meta"><span>Occupancy: confirm with host</span><span>Rate / night: on
+                            request</span></div>
+                    <div class="room-feature-list"><span>Enquire for room features</span></div>
+                    <div class="room-bottom"><strong class="price price-request">Rate on request</strong><button
+                            class="room-select-btn" type="button" data-room-select="Room 05" aria-pressed="false">＋ Add
+                            to selection</button></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card room-unavailable" data-room-status="unavailable">
+                <div class="room-image room-photo room-image-c image-skeleton"><img src="assets/images/actual-property/room 3/WhatsApp Image 2026-11-28 at 09.45.08 (1).jpeg" alt="Room interior at Infinity Homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 06</span><span
+                        class="room-status unavailable">Not currently available</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 06</p>
+                    <h3>Room 06</h3>
+                    <p>This room is currently not listed for booking enquiries.</p>
+                    <div class="room-detail-meta"><span>Availability: unavailable</span><span>Rate: not listed</span>
+                    </div>
+                    <div class="room-bottom"><strong class="price price-request">Not available</strong><span
+                            class="btn-disabled">Unavailable</span></div>
+                </div>
+            </article>
+            <article class="room-card room-detail-card room-unavailable" data-room-status="unavailable">
+                <div class="room-image room-photo room-image-a image-skeleton"><img src="assets/images/actual-property/room 1/WhatsApp Image 2026-11-28 at 09.45.05.jpeg" alt="Room interior at Infinity Homestay" loading="lazy" decoding="async"><span class="room-number">ROOM 07</span><span
+                        class="room-status unavailable">Not currently available</span></div>
+                <div class="room-content">
+                    <p class="room-label">ROOM 07</p>
+                    <h3>Room 07</h3>
+                    <p>This room is currently not listed for booking enquiries.</p>
+                    <div class="room-detail-meta"><span>Availability: unavailable</span><span>Rate: not listed</span>
+                    </div>
+                    <div class="room-bottom"><strong class="price price-request">Not available</strong><span
+                            class="btn-disabled">Unavailable</span></div>
+                </div>
+            </article>
+        </div>
+
+        <p class="fine-print">Room names, exact rates, occupancy, room-specific amenities and photos are awaiting final
+            confirmation. No nightly rates have been invented.</p>
+        <div class="room-page-actions"><a class="btn btn-green" href="contact.html">Enquire about rooms ↗</a><a
+                class="text-link" href="index.html">Return to homepage</a></div>
+    </main>
+    <footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand-block">
+      <a href="index.html" class="footer-logo"><img src="assets/images/logo-white.png" alt="Infinity Homestay"></a>
+      <p>Rooms and local arrangements in the Darjeeling hills.</p>
+      <span class="footer-note">Darjeeling, West Bengal</span>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><a href="index.html">Home</a><a href="room.html">Rooms</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About Infinity</a><a href="contact.html">Contact & Enquiries</a></div>
+    <div class="footer-col"><h4>Find Us</h4><a href="https://maps.app.goo.gl/PZCCDkgX94e68udj6" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a></div>
+  </div>
+  <div class="wrap footer-bottom"><span>© <span id="year"></span> Infinity Homestay</span><span>Darjeeling, West Bengal</span></div>
+</footer>
+    <script src="site-config.js"></script><script src="script.js"></script><script src="rooms-cart.js"></script>
+</body>
+
+</html>
